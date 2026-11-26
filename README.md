@@ -4,5 +4,5 @@
 
 
 
-Pfp by: 荻pote
+Pfp by: 荻pote /
 Banner by: Xilmo
