@@ -1,3 +1,7 @@
 ## ![Header](./githubbannerwkwk.png)
-Physics (Fluid mechanics, aerodynamics, CFD)
-OSINT
+- Physics (fluid mechanics, aerodynamics, CFD)
+- OSINT
+
+
+
+Banner by: Xilmo
